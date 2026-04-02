@@ -11,4 +11,12 @@
 
 > blockcode 
 
+[^1]: Das ist die Fußnote.
 
+```
+{
+    "Firstname": "Michael",
+    "Lastname": Bacher",
+    "Age": "20",
+}
+```
