@@ -20,3 +20,8 @@
     "Age": "20",
 }
 ```
+
+~~The world is flat.~~
+
+- [ ] Informatik lernen
+- [ ] Mathematik lernen
