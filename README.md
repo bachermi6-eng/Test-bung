@@ -25,3 +25,4 @@
 
 - [ ] Informatik lernen
 - [ ] Mathematik lernen
+- [ ] Curling schauen
